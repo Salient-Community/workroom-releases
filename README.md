@@ -23,3 +23,5 @@ It is not open source: you may change it for your own use, but not sell it or pu
 ## Help
 
 Paid support, setup help and consulting: [book a 30-minute call](https://cal.com/kalinin/30min).
+
+If Workroom is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/kalinin).
