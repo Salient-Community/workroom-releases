@@ -1,0 +1,121 @@
+Workroom — free-use licence
+
+Version 3.0 · 30 November 2026
+Copyright (c) 2026 Gleb Kalinin. All rights reserved.
+
+Workroom is free. This licence governs the Workroom software kit you downloaded
+(the "Software"): the command-line tools, the agent skills, the site exporter,
+Workroom Drop and the documentation that ships with them. You pay nothing for
+it. Paid support, setup help and consulting are offered separately and are not
+part of this licence.
+
+If you bought Workroom before 30 November 2026, you may use every release under
+this licence from now on, because it gives you more rights than version 1.0 or
+2.0 did. Your purchase, including its terms of sale and its statutory rights,
+is otherwise unchanged.
+
+1. Who may use the Software
+
+Free of charge:
+
+- private individuals, and
+- small businesses: self-employed people, companies, associations and other
+  organisations that, together with any company that controls them or that
+  they control, (a) had less than EUR 1 million in revenue, or in budget for
+  organisations without revenue, in their last complete financial year, and
+  (b) have not raised more than EUR 1 million from investors in the last
+  24 months.
+
+No registration with the author or fee is needed.
+
+Organisations above either limit, and public bodies, need a company licence:
+write to gleb@salient.community. If a small business grows past a limit, it may
+keep using the releases it has already downloaded under this licence; a company
+licence is needed for releases published after that.
+
+2. What you may do
+
+You may:
+
+- use the Software for any purpose, including paid and client work, within
+  the limits of section 1;
+- install it on as many computers as you like, and let as many people use it as
+  you like, in your household or in your organisation;
+- change the Software for your own use or your organisation's use;
+- keep and use every version you have downloaded for as long as you like.
+
+The notes, vaults and websites you create with the Software are entirely yours.
+Nothing in this licence claims any rights over them, and you may publish or
+share them however you like, including with clients.
+
+3. What you may not do
+
+You may not sell, rent or sublicense the Software, in whole or in part. You may
+not publish or distribute copies of the Software, modified or unmodified; point
+people to the official download at https://workroom.salient.community instead,
+so they get the current release and its updates. You may not offer the
+Software, or a product built primarily on it, to third parties as a product of
+your own. You may not remove or alter this licence or the copyright notices.
+
+You may offer your own services around the Software, such as setting it up for
+a client on the client's computer from the official download, or training
+people to use it.
+
+4. Updates and changes
+
+The author publishes updates at the author's discretion and may change, pause or stop
+the Software, the download or the update service at any time. Releases you
+have already downloaded keep working and stay licensed to you.
+
+5. Possible open-source release
+
+The author may, but is not obliged to, publish Workroom or parts of it under an
+open-source or other public licence at some point. If that happens, you may also
+use the published version under that licence, and where it gives you more rights
+than this agreement, those rights apply to that version. Nothing in this licence
+or on the Workroom site is a promise of such a release.
+
+6. Third-party components
+
+The Software includes components under their own licences. Those licences
+apply to those components, and their texts ship with them:
+
+- Pele 1.9.0 (viewer/pele.global.js), the Mermaid diagram renderer used by the
+  read-only vault view, under the MIT License (viewer/PELE-LICENSE.txt).
+- The local rich-text editor uses React, Tiptap, ProseMirror, Lucide, Yjs,
+  Markdown-it and YAML components under their respective open-source licences,
+  reproduced in viewer/THIRD-PARTY-NOTICES.txt.
+- Any bundled fonts, under the SIL Open Font License, with each family's
+  licence text beside its files.
+
+7. No warranty, and liability
+
+The Software is provided free of charge and as it is, without any warranty
+that it is fit for a particular purpose or free of defects. Keep backups of
+anything that matters to you.
+
+The author is liable without limitation for intent and gross negligence, for
+injury to life, body or health, and under the German Product Liability Act
+(Produkthaftungsgesetz). Otherwise, because the Software is a gift, the author
+is liable only as a donor is under German law (sections 521 and 524 of the
+German Civil Code). Mandatory consumer-protection rules of your country of
+residence remain unaffected.
+
+8. Ending the licence
+
+The author may terminate this licence by email if you seriously breach section 3
+and do not stop within 14 days of being asked to. On termination you must stop
+using the Software, but you may keep and use the notes and vaults you created
+with it.
+
+9. Governing law
+
+German law applies, without prejudice to mandatory consumer-protection rules of
+your country of residence.
+
+10. Support and contact
+
+Paid support, setup help and consulting: write to gleb@salient.community.
+
+Gleb Kalinin, Amsterdamer Str. 21, 13347 Berlin, Germany
+Email: gleb@salient.community
